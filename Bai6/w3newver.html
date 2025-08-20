@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W3 2.000000000</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            display: flex;
+            flex-direction: column;
+            background-color: rgb(197, 45, 91);
+        }
+        header>div{
+            display: flex;
+            justify-content:space-between;
+            padding:20px 20px;
+        }
+        header>div>ul{
+            display: flex;
+            gap:60px
+        }
+        header>ul{
+            display: flex;
+            justify-content: space-evenly;
+            background-color: black;
+            color: aliceblue;
+            padding:13px;
+            list-style: none;
+        }
+        main{
+            display: flex;
+        }
+        main>div{
+            flex:1;
+            background-color: rgb(31, 31, 31);
+            color: rgb(197, 45, 91);
+        }
+        main>section{
+            flex:5;
+
+        }
+        main>div>ul{
+            display: flex;
+            flex-direction: column;
+
+        }
+        main>div>ul>li{
+            text-align: center;
+            padding:2px;
+            border: 1px solid rgb(197, 45, 91);
+            margin:3px 7px;
+            color: aliceblue;
+        }
+        .menu>h2{
+            padding: 30px;
+            text-align: center;
+        }
+        main>section{
+            padding-left: 100px;
+            padding-bottom: 100px;
+        }
+        section h2{
+            padding: 40px;
+        }
+        section code{
+            background-color: rgb(207, 207, 207);
+            display: inline-block;
+            width: 70vw;
+            font-size: large;
+            padding: 50px;
+            border-radius: 10px;
+        }
+        section p{
+            padding: 20px;
+            font-size: larger;
+        }
+        footer{
+            background-color: black;
+            color:white;
+            display: flex;
+            flex-direction: column;
+        }
+        footer>nav{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        h3{
+            padding:30px 0 ;
+        }
+        footer>ul{
+            display: flex;
+            justify-content: space-evenly;
+            list-style: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div>
+            <ul>
+                <span>W3</span>
+                <li>Tutorials</li>
+                <li>Exercise</li>
+                <li>Certificates</li>
+                <li>Services</li>
+                <li>Search</li>
+            </ul>
+            <ul>
+                <li>Spaces</li>
+                <li>For Teachers</li>
+                <li>Upgrade</li>
+                <li>Get Certificates</li>
+                <li>sign in</li>
+            </ul>
+        </div>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>TAIL WIND</li>
+            <li>JAVA SCRIPT</li>
+            <li>SQL</li>
+            <li>JAVA</li>
+            <li>DART</li>
+            <li>FLUTTER</li>
+            <li>PYTHON</li>
+            <li>REACT</li>
+            <li>REDUX</li>
+            <li>C#</li>
+        </ul>
+    </header>
+    <MAIN>
+        <div class="menu">
+            <h2>Python Tutorials</h2>
+            <ul>
+                <li>Variables (var, let, const)</li>
+                <li>Data Types</li>
+                <li>Operators</li>
+                <li>Control Structures (if/else, switch, loops)</li>
+                <li>Functions</li>
+                <li>Arrays</li>
+                <li>Objects</li>
+                <li>Arrow Functions</li>
+                <li>Template Literals</li>
+                <li>Destructuring</li>
+                <li>Spread and Rest Operators</li>
+                <li>Promises</li>
+                <li>async/await</li>
+                <li>DOM Manipulation</li>
+                <li>Events</li>
+                <li>Web APIs (fetch, localStorage)</li>
+                <li>Scope (Global, Function, Block)</li>
+                <li>Higher-Order Functions</li>
+                <li>Modules (import, export)</li>
+                <li>Error Handling (try...catch)</li>
+            </ul>
+        </div>
+        <section class="content">
+            <div class="lesson">
+                <h2>Bài 1: Biến và Kiểu dữ liệu</h2>
+                <p>Các khái niệm cơ bản về biến, hằng số và các kiểu dữ liệu như string, number, boolean, null,
+                    undefined.</p>
+                <pre><code>let name = "JavaScript";
+const year = 2024;
+let isCoding = true;</code></pre>
+                <aside>Biến dùng để lưu trữ dữ liệu, có 3 từ khóa: var, let, const.</aside>
+            </div>
+            <div class="lesson">
+                <h2>Bài 2: Toán tử</h2>
+                <p>Giới thiệu về các loại toán tử: số học (+, -, *, /), gán (=), so sánh (==, ===), logic (&&, ||).</p>
+                <pre><code>let sum = 10 + 5;
+let isEqual = (5 === "5"); // false</code></pre>
+                <aside>Sự khác nhau giữa == và === rất quan trọng!</aside>
+            </div>
+            <div class="lesson">
+                <h2>Bài 3: Cấu trúc điều khiển</h2>
+                <p>Học cách sử dụng if/else, switch và các vòng lặp như for, while để điều khiển luồng chương trình.</p>
+                <pre><code>if (age >= 18) {
+console.log("Bạn đủ tuổi.");
+}
+
+for (let i = 0; i < 3; i++) {
+console.log(i);
+}</code></pre>
+                <aside>Vòng lặp giúp tự động hóa các tác vụ lặp lại.</aside>
+
+            </div>
+            <div class="lesson">
+                <h2>Bài 4: Hàm</h2>
+                <p>Tìm hiểu cách tạo và gọi hàm, sử dụng tham số và trả về giá trị để tái sử dụng mã.</p>
+                <pre><code>function add(a, b) {
+return a + b;
+}
+
+let result = add(5, 10);</code></pre>
+                <aside>Hàm là khối mã có thể gọi lại, giúp code gọn gàng hơn.</aside>
+
+            </div>
+            <div class="lesson">
+                <h2>Bài 5: Mảng và Đối tượng</h2>
+                <p>Học cách lưu trữ dữ liệu theo danh sách (mảng) và theo cặp key-value (đối tượng).</p>
+                <pre><code>const fruits = ["apple", "banana", "cherry"];
+const person = {
+name: "John",
+age: 30
+};</code></pre>
+                <aside>Mảng dùng cho danh sách, đối tượng dùng cho dữ liệu có cấu trúc.</aside>
+            </div>
+        </section>
+    </MAIN>
+    <footer>
+        <nav>
+            <div>
+                <h3>Top Tutorials</h3>
+                <pre>
+HTML Tutorial
+CSS Tutorial
+JavaScript Tutorial
+How To Tutorial
+SQL Tutorial
+Python Tutorial
+W3.CSS Tutorial
+Bootstrap Tutorial
+PHP Tutorial
+Java Tutorial
+C++ Tutorial
+jQuery Tutorial
+                </pre>
+            </div>
+            <div>
+                <h3>Top References</h3>
+                <pre>
+HTML Reference
+CSS Reference
+JavaScript Reference
+SQL Reference
+Python Reference
+W3.CSS Reference
+Bootstrap Reference
+PHP Reference
+HTML Colors
+Java Reference
+Angular Reference
+jQuery Reference
+                </pre>
+            </div>
+            <div>
+                <h3>Top Examples</h3>
+                <pre>HTML Examples
+CSS Examples
+JavaScript Examples
+How To Examples
+SQL Examples
+Python Examples
+W3.CSS Examples
+Bootstrap Examples
+PHP Examples
+Java Examples
+XML Examples
+jQuery Examples</pre>
+            </div>
+        </nav>
+        <ul>
+            <li>Youtube</li>
+            <li>Linkln</li>
+            <li>Discord</li>
+            <li>Facebook</li>
+            <li>Instagram</li>
+            <li>Forum</li>
+            <li>About</li>
+            <li>Academy</li>
+        </ul>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            padding: 0;
+            margin: 0;
+        }
+        .news-com{
+            width: 900px;
+            height: 500px;
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(247, 247, 247);
+        }
+        .news-com a,.news-com p
+        {
+            font-size: 30px;
+            text-decoration: none;
+            color: black;
+        }
+        .pic{
+            width: 900px;
+            height: 450px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        img{
+            object-fit: fill;
+        }
+        .content{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            flex:2;
+            align-items: center;
+        }
+        header ul{
+            flex:3;
+            display: flex;
+            gap:100px;
+            justify-content: flex-end;
+            text-decoration: none;
+            list-style: none;
+            padding-right: 50px;
+        }
+        header ul li a{
+            text-decoration: none;
+            color: aliceblue;
+        }
+        header{
+            display: flex;
+            width: 100vw;
+            padding:0;
+            margin-right: 100px;
+            background-color: rgb(0, 5, 68);
+            color: aliceblue;
+        }
+        main{
+            display: flex;
+            margin-top:200px ;
+        }
+        article{
+            flex:1;
+            display: flex;
+            flex-direction: column;
+            gap:20px;
+            padding: 20px;
+        }
+        header span{
+            flex:1;
+            align-content: center;
+            text-align: center;
+        }
+        article>span{
+            border: 1px solid rgb(0, 0, 58);
+            padding: 20px;
+        }
+        nav ul{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        footer aside{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        footer{
+            background-color: rgb(0, 5, 68);
+            color:white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <span>Tuoi Tre</span>
+        <ul>
+            <li><a href="">Podcast</a></li>
+            <li><a href="">Youtube</a></li>
+            <li><a href="">Can biet</a></li>
+            <li><a href="">Rao vat</a></li>
+            <li><a href="">search</a></li>
+            <li><a href="">account</a></li>
+        </ul>
+        
+    </header>
+    <main>
+            <article>
+                <span>
+                    <span>
+                        <a href="">Điểm chuẩn dự kiến các trường Đại học Quốc gia TP.HCM có ngành vọt lên hơn 29,5 điểm</a>
+                        <aside>Sau 11 lần lọc ảo toàn quốc và nhóm phía Nam, các trường thành viên Đại học Quốc gia TP.HCM bắt đầu hé lộ mức điểm chuẩn dự kiến năm 2025.</aside>
+                    </span>
+                </span>
+                <span>
+                    <span>
+                        <a href="">Bộ GD-ĐT: Các trường không được công bố điểm chuẩn đại học trước 12h30 ngày 22-8</a>
+                        <aside>Sau khi tăng thêm 4 lần lọc ảo, Bộ Giáo dục và Đào tạo đề nghị các cơ sở giáo dục không công bố điểm chuẩn trúng tuyển trước lần lọc ảo cuối cùng trên hệ thống, tức không công bố trước 12h30 ngày 22-8.</aside>
+                    </span>
+                </span>
+                <span>
+                    <span>
+                        <a href="">Điểm chuẩn dự kiến các trường Đại học Quốc gia TP.HCM có ngành vọt lên hơn 29,5 điểm</a>
+                        <aside>Sau 11 lần lọc ảo toàn quốc và nhóm phía Nam, các trường thành viên Đại học Quốc gia TP.HCM bắt đầu hé lộ mức điểm chuẩn dự kiến năm 2025.</aside>
+                    </span>
+                </span>
+                <span>
+                    <span>
+                        <a href="">Bộ GD-ĐT: Các trường không được công bố điểm chuẩn đại học trước 12h30 ngày 22-8</a>
+                        <aside>Sau khi tăng thêm 4 lần lọc ảo, Bộ Giáo dục và Đào tạo đề nghị các cơ sở giáo dục không công bố điểm chuẩn trúng tuyển trước lần lọc ảo cuối cùng trên hệ thống, tức không công bố trước 12h30 ngày 22-8.</aside>
+                    </span>
+                </span>
+                <span>
+                    <span>
+                        <a href="">Điểm chuẩn dự kiến các trường Đại học Quốc gia TP.HCM có ngành vọt lên hơn 29,5 điểm</a>
+                        <aside>Sau 11 lần lọc ảo toàn quốc và nhóm phía Nam, các trường thành viên Đại học Quốc gia TP.HCM bắt đầu hé lộ mức điểm chuẩn dự kiến năm 2025.</aside>
+                    </span>
+                </span>
+                <span>
+                    <span>
+                        <a href="">Bộ GD-ĐT: Các trường không được công bố điểm chuẩn đại học trước 12h30 ngày 22-8</a>
+                        <aside>Sau khi tăng thêm 4 lần lọc ảo, Bộ Giáo dục và Đào tạo đề nghị các cơ sở giáo dục không công bố điểm chuẩn trúng tuyển trước lần lọc ảo cuối cùng trên hệ thống, tức không công bố trước 12h30 ngày 22-8.</aside>
+                    </span>
+                </span>
+            </article>
+            <section class="content">
+                <section class="news-com">
+                    <section class="pic">
+                        <img src="hinh1.png" alt="" width="" >
+                    </section>
+                    
+                    <p><a href="">khởi tố, bắt tạm giam thanh niên hành hung phụ nữ</a></p>
+                </section>
+                                <section class="news-com">
+                    <section class="pic">
+                        <img src="hinh2.png" alt="" width="" >
+                    </section>
+                    
+                    <p><a href="">Khoảnh khắc gác chắn tự động nâng lên khi tàu qua ở Quảng Trị, suýt gây tai nạn</a></p>
+                </section>
+                                <section class="news-com">
+                    <section class="pic">
+                        <img src="hinh3.png" alt="" width="" >
+                    </section>
+                    
+                    <p><a href="">khởi tố, bắt tạm giam thanh niên hành hung phụ nữ</a></p>
+                </section>
+                                <section class="news-com">
+                    <section class="pic">
+                        <img src="hinh4.png" alt="" width="" >
+                    </section>
+                    
+                    <p><a href="">Khoảnh khắc gác chắn tự động nâng lên khi tàu qua ở Quảng Trị, suýt gây tai nạn</a></p>
+                </section>                <section class="news-com">
+                    <section class="pic">
+                        <img src="hinh5.png" alt="" width="" >
+                    </section>
+                    
+                    <p><a href="">Khoảnh khắc gác chắn tự động nâng lên khi tàu qua ở Quảng Trị, suýt gây tai nạn</a></p>
+                </section>
+            </section>
+        </main>
+        <footer>
+            <nav>
+                <ul>
+                    <li><a>Công nghệ</a></li>
+                    <li><a>Công nghệ</a></li>
+                    <li><a>Xe</a></li>
+                    <li><a>Du lịch</a></li>
+                    <li><a>Nhịp sống trẻ</a></li>
+                    <li><a>Văn hóa</a></li>
+                    <li><a>Giải trí</a></li>
+                    <li><a>Thể thao</a></li>
+                    <li><a>Giáo dục</a></li>
+                    <li><a>Khoa học</a></li>
+                    <li><a>Sức khỏe</a></li>
+                    <li><a>Giả thật</a></li>
+                    <li><a>Bạn đọc</a></li>
+                </ul>
+            </nav>
+            <aside>
+                <pre>Tổng biên tập: Lê Thế Chữ
+
+Giấy phép hoạt động báo điện tử tiếng Việt, tiếng Anh Số 561/GP-BTTTT, cấp ngày 25-11-2022.
+
+Thông tin tòa soạn - Thành Đoàn TP.HCM</pre>
+                <pre>Địa chỉ: 60A Hoàng Văn Thụ, phường Đức Nhuận, Tp. Hồ Chí Minh
+
+Hotline: 0918.033.133 - Email: tto@tuoitre.com.vn
+
+Phòng Quảng Cáo Báo Tuổi Trẻ: 028.39974848
+
+Liên hệ Quảng cáo Điều khoản bảo mật Liên hệ góp ý RSS</pre>
+                <pre>Đăng ký email - Mở cổng thông tin
+
+Luôn cập nhật tin tức, sự kiện mới nhất
+
+</pre>
+            </aside>
+        </footer>
+</body>
+</html>
